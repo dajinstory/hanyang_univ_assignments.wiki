@@ -2,7 +2,7 @@
 
 ## hw1 - Comapare the Epsilon of each data types, float and double
 
-- Run Program
+#### Quick Start
 ```
 cd MAT3008/hw1    
 cmake CMakeLists.txt   
