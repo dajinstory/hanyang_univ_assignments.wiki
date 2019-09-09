@@ -20,3 +20,9 @@ use the marchar.c in library
 - src/marchar_double.c   
 modify marchar.c. adjust function to double data type
 
+#### Related Concepts
+
+
+#### my.c
+get_epsilon_n : return the n satisfying Formula 1+2^^(-n)==1   
+get_epsilon : return the epsilon value
