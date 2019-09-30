@@ -93,3 +93,5 @@ void example_8_36(float, float*, float*);
     함수 포인터, 함수 이름, 찾고자 하는 x값의 범위, EPSILON값을 한데 넣어주었습니다.
 
 
+###### main.c의 상단에서 N, NB값을 수정할 수 있고, method마다 최대한 돌릴 iteration 수는 methods.c 의 상단에서 수정할 수 있습니다.
+
