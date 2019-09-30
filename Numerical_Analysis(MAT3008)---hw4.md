@@ -92,6 +92,10 @@ void example_8_36(float, float*, float*);
     function 구조체의 경우, 새로 나오는 함수에 대해서 추가하기 수월하도록 구조화했습니다.   
     함수 포인터, 함수 이름, 찾고자 하는 x값의 범위, EPSILON값을 한데 넣어주었습니다.
 
+#### Results
+![graph_F(R)_1e04](./imgs/graph_F(R)_1e04)
+
+
 
 ###### main.c의 상단에서 N, NB값을 수정할 수 있고, method마다 최대한 돌릴 iteration 수는 methods.c 의 상단에서 수정할 수 있습니다.
 
