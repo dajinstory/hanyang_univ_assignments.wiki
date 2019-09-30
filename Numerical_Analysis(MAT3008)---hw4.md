@@ -92,8 +92,16 @@ void example_8_36(float, float*, float*);
     function 구조체의 경우, 새로 나오는 함수에 대해서 추가하기 수월하도록 구조화했습니다.   
     함수 포인터, 함수 이름, 찾고자 하는 x값의 범위, EPSILON값을 한데 넣어주었습니다.
 
+#### Graphs
+![graph_F(R)](./imgs/graph_F(R).png)
+![graph_8_32](./imgs/graph_8_32.png)
+![graph_8_36](./imgs/graph_8_36.png)
+
 #### Results
-![graph_F(R)_1e04](./imgs/graph_F(R)_1e04)
+![result_F(R)_1e-4](./imgs/result_F(R)_1e-4.png)
+![result_F(R)_1e-6](./imgs/result_F(R)_1e-6.png)
+![result_8_32](./imgs/result_8_32.png)
+![result_8_32](./imgs/result_8_32.png)
 
 
 
